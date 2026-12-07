@@ -1,7 +1,7 @@
 {
  "data": {
   "v": 2,
-  "updated": "2026-12-07T19:13:51.849895+00:00",
+  "updated": "2026-12-07T19:57:07.234881+00:00",
   "machines": {
    "MU7ZL-5TD5L-RXTD5-RVK25-4JRG7": {
     "on": true,
@@ -13,7 +13,7 @@
       "exp": ""
      },
      "reup": {
-      "on": false,
+      "on": true,
       "exp": "2027-01-07"
      }
     }
@@ -48,5 +48,5 @@
    }
   }
  },
- "sig": "d33e188a03a1e11bf98e5236730ba64ec2b4bbfba36e4044dfa8fbab2e37409a7ef09cd34c81233d3c9824dde33ef22be93c4059dc7d0a96aacc50b042d55904"
+ "sig": "599038714eec4b8b8d3508e10ba5a25c4370d8b368cbe4e2a49f731a733ece2665faa85836b1450664663e1eb93c5f41a64c37e594df4a510bf410cc251fe902"
 }
