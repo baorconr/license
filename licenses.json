@@ -1,12 +1,18 @@
 {
  "data": {
-  "v": 1,
-  "updated": "2026-12-07T08:02:52.754545+00:00",
+  "v": 2,
+  "updated": "2026-12-07T13:01:08.560529+00:00",
   "machines": {
    "MU7ZL-5TD5L-RXTD5-RVK25-4JRG7": {
-    "on": false,
-    "exp": "2027-01-13",
-    "note": ""
+    "on": true,
+    "exp": "",
+    "note": "",
+    "products": {
+     "fullman": {
+      "on": true,
+      "exp": ""
+     }
+    }
    },
    "54UU8-565YA-GM5G5-75EMG-ARE2G": {
     "on": false,
@@ -20,5 +26,5 @@
    }
   }
  },
- "sig": "6fafd1118201d2b51758c73d5c2ced08bb3704e48ed910805b848454dec0d7db8f7aa6964f5138fe602008f9c66aab0c27df322eaeab79bb2ddc72271ca9740d"
+ "sig": "2791fde0bf8fcafe2a7db3c2c4b73be74cff89ce9c6b5d5d4193a5b88e59b558de55ae189106f47348ea496c4e0bbc3bb71160568df7945a67d8e0b53002150b"
 }
