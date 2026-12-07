@@ -1,7 +1,7 @@
 {
  "data": {
   "v": 2,
-  "updated": "2026-12-07T19:57:30.749983+00:00",
+  "updated": "2026-12-07T20:21:11.429448+00:00",
   "machines": {
    "MU7ZL-5TD5L-RXTD5-RVK25-4JRG7": {
     "on": true,
@@ -19,9 +19,15 @@
     }
    },
    "54UU8-565YA-GM5G5-75EMG-ARE2G": {
-    "on": false,
-    "exp": "2027-10-07",
-    "note": "TUẤN XÓM DƯỚI"
+    "on": true,
+    "exp": "",
+    "note": "TUẤN XÓM DƯỚI",
+    "products": {
+     "fullman": {
+      "on": true,
+      "exp": ""
+     }
+    }
    },
    "VW5ML-BELVR-XZ3EV-ASKYE-FBFFC": {
     "on": true,
@@ -48,5 +54,5 @@
    }
   }
  },
- "sig": "7652d22ea450bbd601a8f543bf89a4afdc7e63ffd1c7e81bc0e4ca7f8a8ff7ce492fbdd834d4f46c20b001069089aaa0091bc7881d78ed60b08c6e1260c2480c"
+ "sig": "47c784da7e588d421409eb3e8adc72603f2201b57b4d2f02b2086ed116541a19dd6030085fdb5fa1af337b33870a58f8d2dceb10cdfde3fc60fd3300ec67f40f"
 }
