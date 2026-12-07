@@ -1,7 +1,7 @@
 {
  "data": {
   "v": 2,
-  "updated": "2026-12-07T19:13:24.527347+00:00",
+  "updated": "2026-12-07T19:13:51.849895+00:00",
   "machines": {
    "MU7ZL-5TD5L-RXTD5-RVK25-4JRG7": {
     "on": true,
@@ -36,8 +36,17 @@
       "exp": "2027-03-08"
      }
     }
+   },
+   "JYV4L-3TMC8-Y5NFE-4XBK5-9NAEY": {
+    "note": "THUẬN NGU",
+    "products": {
+     "reup": {
+      "on": true,
+      "exp": "2027-02-08"
+     }
+    }
    }
   }
  },
- "sig": "309c99ffa223dc4b20c08df9e7ba59f19384bb0121d4b5a92c8cb6b5dc2c99b8736fd29d0f276494e86c350c12de197b6e55b100af6965a5217bf1e6da956208"
+ "sig": "d33e188a03a1e11bf98e5236730ba64ec2b4bbfba36e4044dfa8fbab2e37409a7ef09cd34c81233d3c9824dde33ef22be93c4059dc7d0a96aacc50b042d55904"
 }
