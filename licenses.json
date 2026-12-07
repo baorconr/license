@@ -1,10 +1,10 @@
 {
  "data": {
   "v": 1,
-  "updated": "2026-12-07T06:09:46.758056+00:00",
+  "updated": "2026-12-07T06:36:25.667384+00:00",
   "machines": {
    "MU7ZL-5TD5L-RXTD5-RVK25-4JRG7": {
-    "on": false,
+    "on": true,
     "exp": "2027-01-13",
     "note": ""
    },
@@ -15,5 +15,5 @@
    }
   }
  },
- "sig": "b4b9c3b134647e544e81fb5ce6a687b4ac7c2852aa1ce0d2d069ef7ba565cb42a9d9a266f73cc7a9c75a67a5cfbfb62d102f03cf15da01bf2b6e8119bca7640e"
+ "sig": "a719ade7d1a73bb1fbd080e6a452fa68f68ec20b392c365f3222e252e1a9c6b76bc685c19007d2794d24d3fb318f6517879501ec93d04d7b023c90492b9b200e"
 }
