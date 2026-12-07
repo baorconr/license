@@ -1,7 +1,7 @@
 {
  "data": {
   "v": 2,
-  "updated": "2026-12-07T13:42:14.363635+00:00",
+  "updated": "2026-12-07T19:13:24.527347+00:00",
   "machines": {
    "MU7ZL-5TD5L-RXTD5-RVK25-4JRG7": {
     "on": true,
@@ -27,8 +27,17 @@
     "on": true,
     "exp": "2027-01-07",
     "note": "TỌI"
+   },
+   "58REB-HKKAC-AHDAG-LZYSW-ZXH44": {
+    "note": "MR WIN ( THẮNG TRẦN )",
+    "products": {
+     "reup": {
+      "on": true,
+      "exp": "2027-03-08"
+     }
+    }
    }
   }
  },
- "sig": "e636af40bb3ecb329b4d36195fec875f8b388361a899931658f43988586f92b86a2fa94127667f679d7b1827e894e0672f6d1bf6489ab1e9b87b3b5be63ad400"
+ "sig": "309c99ffa223dc4b20c08df9e7ba59f19384bb0121d4b5a92c8cb6b5dc2c99b8736fd29d0f276494e86c350c12de197b6e55b100af6965a5217bf1e6da956208"
 }
