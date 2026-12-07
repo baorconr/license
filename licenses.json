@@ -1,7 +1,7 @@
 {
  "data": {
   "v": 1,
-  "updated": "2026-12-07T06:57:04.669916+00:00",
+  "updated": "2026-12-07T08:01:37.568961+00:00",
   "machines": {
    "MU7ZL-5TD5L-RXTD5-RVK25-4JRG7": {
     "on": true,
@@ -9,7 +9,7 @@
     "note": ""
    },
    "54UU8-565YA-GM5G5-75EMG-ARE2G": {
-    "on": true,
+    "on": false,
     "exp": "2027-10-07",
     "note": "TUẤN XÓM DƯỚI"
    },
@@ -20,5 +20,5 @@
    }
   }
  },
- "sig": "d37050b4adb43c65c2ff9385f1a2354f9969063cc6fa7bef8c050e1a9a0ec77c966b1a4acdd06e78672b45cdc03bf71781205c07f4183d220d136d36d66e4e01"
+ "sig": "148ec7eb56c72dc2e8a1f26cdb2e97f457ca70bdc2575d5b46e9db8b1c7baf32697202cfa8aabc6c5301bf9c980156379b4f50abd9b378001928a3ddac4c660d"
 }
