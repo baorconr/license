@@ -1,7 +1,7 @@
 {
  "data": {
   "v": 2,
-  "updated": "2026-12-07T20:21:11.429448+00:00",
+  "updated": "2026-12-11T12:32:44.883024+00:00",
   "machines": {
    "MU7ZL-5TD5L-RXTD5-RVK25-4JRG7": {
     "on": true,
@@ -51,8 +51,17 @@
       "exp": "2027-02-08"
      }
     }
+   },
+   "X7AYW-HGRWP-RDHUE-QAUWB-K3N78": {
+    "note": "PHAN THÀNH LONG",
+    "products": {
+     "reup": {
+      "on": true,
+      "exp": "2027-02-11"
+     }
+    }
    }
   }
  },
- "sig": "47c784da7e588d421409eb3e8adc72603f2201b57b4d2f02b2086ed116541a19dd6030085fdb5fa1af337b33870a58f8d2dceb10cdfde3fc60fd3300ec67f40f"
+ "sig": "96e6e1e8ce9129247a83b2ef5ce17f2d9bdee69eddd17e226b335b7fa4ce48a113d5e08abcc1228b5faf3e67d45b07b2ad680db63d8933f8f6ea1989ddbbfb03"
 }
