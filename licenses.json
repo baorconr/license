@@ -1,7 +1,7 @@
 {
  "data": {
   "v": 2,
-  "updated": "2026-12-11T12:32:44.883024+00:00",
+  "updated": "2026-12-26T14:22:12.871402+00:00",
   "machines": {
    "MU7ZL-5TD5L-RXTD5-RVK25-4JRG7": {
     "on": true,
@@ -60,8 +60,17 @@
       "exp": "2027-02-11"
      }
     }
+   },
+   "QNAY2-Z97DR-3TTKY-CDX4J-ZRV2Z": {
+    "note": "CHƠN",
+    "products": {
+     "reup": {
+      "on": true,
+      "exp": "2027-01-26"
+     }
+    }
    }
   }
  },
- "sig": "96e6e1e8ce9129247a83b2ef5ce17f2d9bdee69eddd17e226b335b7fa4ce48a113d5e08abcc1228b5faf3e67d45b07b2ad680db63d8933f8f6ea1989ddbbfb03"
+ "sig": "ae11c6679d8471c0177555632265804cfa3506fc8225911f33ce2a9dc4ac7b1ed218c73e42c0d2518d408f5ad54c7798b1b38a0ee2789d287272b8a3bd85e50c"
 }
